@@ -1,0 +1,9 @@
+{
+	"id": "line-select-on-gutter-click",
+	"name": "Line Select on Gutter Click",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Click or drag in the left gutter / line-number area to select whole lines (VSCode-style).",
+	"author": "sun",
+	"isDesktopOnly": false
+}
